@@ -2009,6 +2009,78 @@
       "vebus_inverter_input_voltage_phase": {
         "name": "Входное напряжение {phase}"
       },
+      "vebus_inverter_led_absorption": {
+        "name": "LED Absorption",
+        "state": {
+          "blinking": "Мигает",
+          "blinking_inverted": "Мигает инверсно",
+          "off": "Выкл.",
+          "on": "Вкл."
+        }
+      },
+      "vebus_inverter_led_bulk": {
+        "name": "LED Bulk",
+        "state": {
+          "blinking": "Мигает",
+          "blinking_inverted": "Мигает инверсно",
+          "off": "Выкл.",
+          "on": "Вкл."
+        }
+      },
+      "vebus_inverter_led_float": {
+        "name": "LED Float",
+        "state": {
+          "blinking": "Мигает",
+          "blinking_inverted": "Мигает инверсно",
+          "off": "Выкл.",
+          "on": "Вкл."
+        }
+      },
+      "vebus_inverter_led_inverter": {
+        "name": "LED инвертора",
+        "state": {
+          "blinking": "Мигает",
+          "blinking_inverted": "Мигает инверсно",
+          "off": "Выкл.",
+          "on": "Вкл."
+        }
+      },
+      "vebus_inverter_led_low_battery": {
+        "name": "LED низкого заряда",
+        "state": {
+          "blinking": "Мигает",
+          "blinking_inverted": "Мигает инверсно",
+          "off": "Выкл.",
+          "on": "Вкл."
+        }
+      },
+      "vebus_inverter_led_mains": {
+        "name": "LED сети",
+        "state": {
+          "blinking": "Мигает",
+          "blinking_inverted": "Мигает инверсно",
+          "off": "Выкл.",
+          "on": "Вкл."
+        }
+      },
+      "vebus_inverter_led_overload": {
+        "name": "LED перегрузки",
+        "state": {
+          "blinking": "Мигает",
+          "blinking_inverted": "Мигает инверсно",
+          "off": "Выкл.",
+          "on": "Вкл."
+        }
+      },
+      "vebus_inverter_led_temperature": {
+        "name": "LED температуры",
+        "state": {
+          "blinking": "Мигает",
+          "blinking_inverted": "Мигает инверсно",
+          "off": "Выкл.",
+          "on": "Вкл."
+        }
+      },
       "vebus_inverter_output_apparent_power_phase": {
         "name": "Полная выходная мощность {phase}"
       },
