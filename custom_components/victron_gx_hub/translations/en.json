@@ -249,6 +249,9 @@
       "gps_connected": {
         "name": "Connected"
       },
+      "hub4_pv_power_limiter_active": {
+        "name": "Feed-in limiting active"
+      },
       "inverter_alarm_high_temperature": {
         "name": "High temperature alarm"
       },
@@ -273,6 +276,9 @@
       "inverter_alarm_ripple": {
         "name": "Ripple alarm"
       },
+      "platform_firmware_large_image_support": {
+        "name": "Large image support"
+      },
       "solarcharger_load_state": {
         "name": "Load state"
       },
@@ -295,6 +301,9 @@
     "button": {
       "platform_device_reboot": {
         "name": "Device reboot"
+      },
+      "platform_network_wifi_scan": {
+        "name": "Scan"
       }
     },
     "device_tracker": {
@@ -534,6 +543,14 @@
           "node_red": "Node-RED",
           "off": "Off",
           "sell": "Sell"
+        }
+      },
+      "system_vrm_portal_mode": {
+        "name": "VRM portal access level",
+        "state": {
+          "full": "Full",
+          "off": "Off",
+          "read_only": "Read-only"
         }
       },
       "vebus_inverter_mode": {
@@ -1347,11 +1364,56 @@
       "multi_yield_yesterday": {
         "name": "Yield yesterday"
       },
+      "platform_device_hq_serial_number": {
+        "name": "HQ serial number"
+      },
+      "platform_device_model": {
+        "name": "Model"
+      },
+      "platform_device_product_id": {
+        "name": "Product ID"
+      },
+      "platform_device_unique_id": {
+        "name": "VRM portal ID"
+      },
+      "platform_firmware_installed_build": {
+        "name": "Build date/time"
+      },
+      "platform_firmware_installed_image_type": {
+        "name": "Image type"
+      },
+      "platform_firmware_online_available_build": {
+        "name": "Update build date/time"
+      },
+      "platform_network_ethernet_link_local_ip_address": {
+        "name": "Link-local IP address"
+      },
+      "platform_network_has_bluetooth_support": {
+        "name": "Has Bluetooth support"
+      },
+      "platform_network_wifi_signal_strength": {
+        "name": "Signal strength"
+      },
       "platform_venus_firmware_available_version": {
         "name": "Available version"
       },
       "platform_venus_firmware_installed_version": {
         "name": "Installed version"
+      },
+      "platform_venus_firmware_progress": {
+        "name": "Firmware update progress"
+      },
+      "platform_venus_firmware_state": {
+        "name": "Firmware update state",
+        "state": {
+          "checking": "Checking",
+          "downloading_and_installing": "Downloading and installing",
+          "error_during_check": "Error during check",
+          "error_during_update": "Error during update",
+          "idle": "Idle",
+          "rebooting": "Rebooting",
+          "update_file_not_found": "Update file not found"
+        }
       },
       "pvinverter_current_phase": {
         "name": "Current {phase}"
@@ -1605,6 +1667,15 @@
       },
       "system_dc_pv_power": {
         "name": "PV power"
+      },
+      "system_dvcc_state": {
+        "name": "DVCC state",
+        "state": {
+          "forced_off": "Forced off",
+          "forced_on": "Forced on",
+          "off": "Off",
+          "on": "On"
+        }
       },
       "system_dynamicess_available_overhead": {
         "name": "Dynamic ESS available overhead"
@@ -2152,6 +2223,12 @@
       "generator_manual_start": {
         "name": "Manual start"
       },
+      "hub4_force_charge": {
+        "name": "Force charge"
+      },
+      "hub4_pv_disable": {
+        "name": "Disable PV inverters"
+      },
       "multi_disable_charge": {
         "name": "ESS disable charge"
       },
@@ -2160,6 +2237,15 @@
       },
       "multi_relay0_state": {
         "name": "Relay on Multi RS state"
+      },
+      "platform_network_ethernet_gateway_enabled": {
+        "name": "Allow using Ethernet for internet access"
+      },
+      "platform_network_wifi_gateway_enabled": {
+        "name": "Allow using Wi-Fi for internet access"
+      },
+      "platform_services_access_point_enabled": {
+        "name": "Create access point"
       },
       "solarcharger_relay_state": {
         "name": "Relay state"
@@ -2170,11 +2256,20 @@
       "switchable_output_output_state": {
         "name": "State"
       },
+      "system_dvcc": {
+        "name": "DVCC"
+      },
+      "system_ess_always_peak_shave": {
+        "name": "ESS always peak shave"
+      },
       "system_ess_battery_use": {
         "name": "ESS only critical loads from battery"
       },
       "system_ess_schedule_charge_slot_enabled": {
         "name": "ESS BatteryLife schedule charge {slot} enabled"
+      },
+      "system_pv_disable": {
+        "name": "Disable all PV"
       },
       "system_relay_relay": {
         "name": "Relay {relay} state"
