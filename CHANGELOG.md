@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.4.0] - 2026-12-06
+
+### Features
+- bump victron-mqtt to 2026.12.2 and add text platform
+
+### Bug Fixes
+- lower victron-mqtt floor for hassfest
+- add GX platform and settings entity translations
+- add VE.Bus LED sensor translations
+
 ## [1.3.1] - 2026-10-02
 
 ### Bug Fixes
