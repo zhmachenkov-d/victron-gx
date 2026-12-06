@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 ## [1.3.1] - 2026-10-02
 
 ### Bug Fixes
+
 - allow victron-mqtt to track Home Assistant updates
 - pin victron-mqtt to 2026.9.5 for hassfest
 - bump victron-mqtt to 2026.9.14

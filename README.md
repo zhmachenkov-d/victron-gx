@@ -30,8 +30,8 @@ Assistant entities as Victron metrics are discovered.
 - A Victron GX device with MQTT on LAN enabled
 - Network access from Home Assistant to the GX device MQTT broker
 
-The integration package requires `victron-mqtt>=2026.9.5` through
-`custom_components/victron_gx_hub/manifest.json`.
+The integration package requires `victron-mqtt>=2026.11.6` through
+`custom_components/victron_gx_hub/manifest.json` (developed against 2026.12.2).
 
 ## Installation
 
