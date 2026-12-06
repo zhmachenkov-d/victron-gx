@@ -313,6 +313,50 @@ def test_new_metric_callback_receives_mapped_device_info(
     assert len(callback_calls) == 1
 
 
+@pytest.mark.parametrize(
+    "resolved_kind",
+    [MetricKind.SWITCH, MetricKind.SELECT],
+)
+def test_dynamic_descriptor_dispatches_via_resolved_metric_kind(
+    hass: HomeAssistant,
+    config_entry: MockConfigEntry,
+    fake_victron_hub: type[FakeVictronVenusHub],
+    resolved_kind: MetricKind,
+) -> None:
+    """Route DYNAMIC descriptors using the resolved metric_kind property."""
+    hub = Hub(hass, config_entry)
+    device = FakeDevice()
+    # WritableMetric keeps DYNAMIC descriptor; property resolves to SWITCH/SELECT.
+    metric = FakeMetric(metric_kind=resolved_kind)
+    resolved_calls: list[MetricKind] = []
+    dynamic_calls: list[MetricKind] = []
+
+    def on_resolved(
+        _device: FakeDevice,
+        _metric: FakeMetric,
+        _device_info: Any,
+        _installation_id: str,
+    ) -> None:
+        resolved_calls.append(resolved_kind)
+
+    def on_dynamic(
+        _device: FakeDevice,
+        _metric: FakeMetric,
+        _device_info: Any,
+        _installation_id: str,
+    ) -> None:
+        dynamic_calls.append(MetricKind.DYNAMIC)
+
+    hub.register_new_metric_callback(resolved_kind, on_resolved)
+    hub.register_new_metric_callback(MetricKind.DYNAMIC, on_dynamic)
+    fake_victron_hub.instances[0].on_new_metric(
+        fake_victron_hub.instances[0], device, metric
+    )
+
+    assert resolved_calls == [resolved_kind]
+    assert dynamic_calls == []
+
+
 def test_is_device_connected_checks_known_victron_devices(
     hass: HomeAssistant,
     config_entry: MockConfigEntry,

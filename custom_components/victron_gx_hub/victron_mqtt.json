@@ -1,5 +1,5 @@
 {
-  "SchemaVersion": "1.0.0",
+  "SchemaVersion": "1.1.0",
   "Comment": "Custom topic overlay for victron_gx_hub. Entries override library built-ins by short_id; unlisted topics are untouched.",
   "topics": [
     {
@@ -20,6 +20,7 @@
       "is_adjustable_suffix": null,
       "output_type": null,
       "labels": null,
+      "nullable": false,
       "key_values": {},
       "experimental": false,
       "depends_on": [],
@@ -48,6 +49,7 @@
       "is_adjustable_suffix": null,
       "output_type": null,
       "labels": null,
+      "nullable": false,
       "key_values": {},
       "experimental": false,
       "depends_on": [],
@@ -76,6 +78,7 @@
       "is_adjustable_suffix": null,
       "output_type": null,
       "labels": null,
+      "nullable": false,
       "key_values": {},
       "experimental": false,
       "depends_on": [],
@@ -104,6 +107,7 @@
       "is_adjustable_suffix": null,
       "output_type": null,
       "labels": null,
+      "nullable": false,
       "key_values": {},
       "experimental": false,
       "depends_on": [],
@@ -132,6 +136,7 @@
       "is_adjustable_suffix": null,
       "output_type": null,
       "labels": null,
+      "nullable": false,
       "key_values": {},
       "experimental": false,
       "depends_on": [
